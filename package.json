@@ -1,0 +1,21 @@
+{
+  "name": "juniors-seo-plugin",
+  "version": "1.0.0",
+  "description": "A powerful, self-hosted SEO Admin Panel for Next.js applications.",
+  "main": "index.js",
+  "keywords": [
+    "nextjs",
+    "seo",
+    "admin",
+    "metadata",
+    "schema",
+    "structured-data"
+  ],
+  "author": "Junior",
+  "license": "MIT",
+  "dependencies": {
+    "lucide-react": "^0.454.0",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^2.5.4"
+  }
+}
